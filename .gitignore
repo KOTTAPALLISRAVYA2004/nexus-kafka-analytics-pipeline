@@ -1,0 +1,12 @@
+env/
+venv/
+__pycache__/
+target/
+logs/
+.dbt/
+*.log
+*.tmp
+.DS_Store
+node_modules/
+rsa_key_pkcs8.p8
+rsa_key.pub

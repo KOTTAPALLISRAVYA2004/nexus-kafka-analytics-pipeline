@@ -1,0 +1,14 @@
+version: 2
+ 
+sources:
+  - name: raw
+    database: NEXUS_DB
+    schema: RAW
+ 
+    tables:
+      - name: orders_raw
+      - name: payments_raw
+      - name: page_views_raw
+      - name: cart_events_raw
+      - name: customer_updates_raw
+ 
